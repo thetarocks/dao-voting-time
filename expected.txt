@@ -1,0 +1,80 @@
+0.5 113 24.750412416588365 31.226540700175793 69 25 60 6
+dao
+Aave        18.538394
+Arbitrum    52.855193
+ENS         -0.559899
+Uniswap     19.663749
+Name: gap, dtype: float64
+0.75 113 17.67245453510227 20.55291205060168 64 13 39 1
+dao
+Aave         1.677331
+Arbitrum    53.563021
+ENS          4.785382
+Uniswap     18.179098
+Name: gap, dtype: float64
+0.9 113 10.25796409164521 11.60027399348334 57 7 12 0
+dao
+Aave        -1.604802
+Arbitrum    27.412748
+ENS         -0.936727
+Uniswap      9.886777
+Name: gap, dtype: float64
+Aave 13 8.0 114 0.05747126436781609
+Arbitrum 29 11.0 0 0.0004997501249375312
+ENS 10 8.0 712 0.3563218390804598
+Uniswap 16 11.0 126 0.06346826586706647
+Gitcoin 9 3.0 14 0.0074962518740629685
+0.5 89 zero     31.684632
+local    25.266573
+pool     28.055186
+dtype: float64                zero      local       pool
+dao                                      
+Aave      28.073294  30.953467  32.106536
+Arbitrum  54.067655  15.892391  29.604510
+ENS       15.285113  19.859236  21.074071
+Uniswap   27.228311  31.991227  27.650652 dao
+Aave        25
+Uniswap     24
+Arbitrum    22
+ENS         18
+Name: count, dtype: int64 48
+zero     24.334983
+local    28.344662
+pool     27.546453
+dtype: float64
+0.75 89 zero     27.018287
+local    18.047401
+pool     25.220748
+dtype: float64                zero      local       pool
+dao                                      
+Aave      17.659807  23.386655  24.406174
+Arbitrum  54.607509  11.552268  37.287322
+ENS       11.822140  11.329428  15.552745
+Uniswap   22.873693  23.478030  22.259240 dao
+Aave        25
+Uniswap     24
+Arbitrum    22
+ENS         18
+Name: count, dtype: int64 49
+zero     17.959140
+local    20.180131
+pool     21.258590
+dtype: float64
+0.9 89 zero     15.302401
+local    12.344313
+pool     14.352830
+dtype: float64                zero      local       pool
+dao                                      
+Aave       8.006626   9.307310  12.014830
+Arbitrum  27.802708  12.199913  17.823781
+ENS        9.011984   9.132542  12.747669
+Uniswap   16.161365  18.049053  14.810414 dao
+Aave        25
+Uniswap     24
+Arbitrum    22
+ENS         18
+Name: count, dtype: int64 50
+zero     11.197823
+local    12.391728
+pool     13.213115
+dtype: float64
